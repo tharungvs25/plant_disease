@@ -1,0 +1,5 @@
+plant_disease_model.h5
+
+.DS_Store
+.gradio/
+plant.code-workspace
