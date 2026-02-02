@@ -1,5 +1,34 @@
+# Model files (too large for git)
 plant_disease_model.h5
 
+# Dataset (too large for git)
+PlantVillage/
+
+# System files
 .DS_Store
 .gradio/
+.dist/
+
+# IDE files
 plant.code-workspace
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment
+venv/
+env/
+ENV/
